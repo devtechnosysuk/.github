@@ -14,9 +14,16 @@ Visit our website: [devtechnosys.uk](https://devtechnosys.uk)
 
 See our [mobile app development services](https://devtechnosys.uk/mobile-app-development-services.php) for UK businesses.
 
-Our team also offers [AI development services](https://devtechnosys.uk/ai-development-services.php) for UK companies.
-
 Read our latest guides on the [Dev Technosys UK blog](https://devtechnosys.uk/blog/).
+
+## Latest UK guides (2027)
+
+- [AI development cost in the UK](https://devtechnosys.uk/blog/ai-development-cost-uk/)
+- [Education app development in the UK](https://devtechnosys.uk/blog/education-app-development-uk/)
+- [Garage management software for UK garages](https://devtechnosys.uk/blog/garage-management-software-uk/)
+- [Social media app development cost in the UK](https://devtechnosys.uk/blog/social-media-app-development-cost-in-uk/)
+- [Video streaming app development cost in the UK](https://devtechnosys.uk/blog/video-streaming-app-development-cost-in-uk/)
+- [Recruitment CRM for UK agencies](https://devtechnosys.uk/blog/recruitment-crm-uk/)
 
 ## Quality and security
 
