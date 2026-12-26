@@ -14,6 +14,8 @@ Visit our website: [devtechnosys.uk](https://devtechnosys.uk)
 
 See our [mobile app development services](https://devtechnosys.uk/mobile-app-development-services.php) for UK businesses.
 
+We also offer [AI development services](https://devtechnosys.uk/ai-development-services.php) for UK teams that want chatbots, automation and AI features.
+
 Read our latest guides on the [Dev Technosys UK blog](https://devtechnosys.uk/blog/).
 
 ## Latest UK guides (2027)
